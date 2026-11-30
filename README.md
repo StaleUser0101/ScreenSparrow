@@ -1,5 +1,7 @@
 # ScreenSparrow
 
+<img src="ScreenSparrow/Assets/ScreenSparrow-256.png" alt="ScreenSparrow application icon" width="112">
+
 ScreenSparrow is a lightweight, easy-to-use screen recorder for Windows 11, independently developed by **StaleUser0101**. See the [changelog](CHANGELOG.md) for v0.1.10, the first public release.
 
 ## Features
@@ -8,6 +10,26 @@ ScreenSparrow is a lightweight, easy-to-use screen recorder for Windows 11, inde
 - Capture system playback audio, your microphone, both, or no audio.
 - Start, stop, pause, or resume with keyboard shortcuts or the system tray. An optional countdown gives you time to prepare.
 - Choose a recording folder, adjust audio levels, and switch between hardware and software encoding in Settings.
+
+## Screenshots
+
+### Main window
+
+<img src="screenshots/main-window.png" alt="ScreenSparrow main window showing source and audio selectors, recording status, and the Start Recording button" width="534">
+
+*Choose what to capture and start recording.*
+
+### Settings
+
+<img src="screenshots/settings.png" alt="ScreenSparrow Settings showing video quality, hardware encoding, and audio playback options" width="605">
+
+*Adjust video quality, encoding, and audio options.*
+
+### Hotkeys
+
+<img src="screenshots/hotkeys.png" alt="ScreenSparrow Hotkeys window showing Ctrl + Alt + R for start or stop and Ctrl + Alt + P for pause or resume" width="491">
+
+*Control recording with shortcuts while the app is hidden.*
 
 ## Requirements and installation
 
