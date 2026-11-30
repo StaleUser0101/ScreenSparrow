@@ -1,0 +1,13 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+dist/
+*.log
+
+# Private development history
+/docs/Project-Spec-v1.2.md
+/docs/Development-Status.md
+/docs/Employee-Quick-Start.txt
+/docs/Decisions-*.md

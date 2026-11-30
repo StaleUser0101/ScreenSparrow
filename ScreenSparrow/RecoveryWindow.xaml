@@ -1,0 +1,37 @@
+<Window x:Class="ScreenSparrow.RecoveryWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ScreenSparrow — Unfinished recordings" Width="680" Height="450" MinWidth="580" MinHeight="390"
+        WindowStartupLocation="CenterOwner" ResizeMode="CanResize" Background="#F5F8FC" ShowInTaskbar="False">
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/><RowDefinition Height="12"/>
+            <RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Unfinished recordings found" Foreground="#10203D" FontWeight="Bold" FontSize="22"/>
+            <TextBlock Text="ScreenSparrow found files from an interrupted or failed recording. No files will be deleted automatically."
+                       Foreground="#586680" TextWrapping="Wrap" Margin="0,6,0,0" FontSize="13"/>
+        </StackPanel>
+        <Border Grid.Row="2" Background="White" BorderBrush="#D8E2EE" BorderThickness="1" CornerRadius="10" Padding="10">
+            <ListBox x:Name="FilesList" SelectionMode="Extended" BorderThickness="0" ScrollViewer.VerticalScrollBarVisibility="Auto">
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel Margin="4,6">
+                            <TextBlock Text="{Binding DisplayName}" FontWeight="SemiBold" Foreground="#10203D"/>
+                            <TextBlock Text="{Binding Details}" Foreground="#586680" FontSize="11" Margin="0,4,0,0"/>
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+        </Border>
+        <TextBlock Grid.Row="3" Text="Save Recovery Copy copies the original MP4 without repairing it. The copy may not play. Verify it before deleting the unfinished file."
+                   TextWrapping="Wrap" Foreground="#586680" FontSize="12" Margin="2,12,2,4"/>
+        <WrapPanel Grid.Row="4" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="Open Folder" Click="Open_Click" Background="White" BorderBrush="#D8E2EE"/>
+            <Button Content="Save Recovery Copy" Click="Recover_Click" Background="#EFF5FF" BorderBrush="#D8E2EE"/>
+            <Button Content="Delete Selected" Click="Delete_Click" Background="White" BorderBrush="#D8E2EE"/>
+            <Button Content="Keep for Later" IsCancel="True" Click="Later_Click" Background="#1765D1" Foreground="White" BorderThickness="0" Margin="0"/>
+        </WrapPanel>
+    </Grid>
+</Window>

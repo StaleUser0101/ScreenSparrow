@@ -1,0 +1,40 @@
+<Window x:Class="ScreenSparrow.HotkeysWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ScreenSparrow — Hotkeys" Width="505" Height="330" MinWidth="470" MinHeight="310"
+        WindowStartupLocation="CenterOwner" ResizeMode="CanResize" Background="#F5F8FC"
+        ShowInTaskbar="False">
+    <Grid Margin="24">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/><RowDefinition Height="14"/>
+            <RowDefinition Height="*"/><RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Recording keyboard shortcuts" Foreground="#10203D" FontWeight="Bold" FontSize="22"/>
+            <TextBlock Text="You can use these while ScreenSparrow is hidden." Foreground="#586680" FontSize="13" Margin="0,5,0,0"/>
+        </StackPanel>
+        <Border Grid.Row="2" Background="White" BorderBrush="#D8E2EE" BorderThickness="1" CornerRadius="12" Padding="17">
+            <StackPanel>
+                <Grid Margin="0,3,0,12">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <TextBlock Text="Start / Stop Recording" VerticalAlignment="Center" FontSize="14"/>
+                    <Border Grid.Column="1" Background="#F1F6FF" Padding="9,6" CornerRadius="6">
+                        <TextBlock Text="Ctrl + Alt + R" Foreground="#10203D" FontWeight="SemiBold"/>
+                    </Border>
+                </Grid>
+                <Grid Margin="0,2,0,12">
+                    <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                    <TextBlock Text="Pause / Resume" VerticalAlignment="Center" FontSize="14"/>
+                    <Border Grid.Column="1" Background="#F1F6FF" Padding="9,6" CornerRadius="6">
+                        <TextBlock Text="Ctrl + Alt + P" Foreground="#10203D" FontWeight="SemiBold"/>
+                    </Border>
+                </Grid>
+                <TextBlock Text="You can also right-click the bird icon in the Windows system tray and select Stop Recording or Pause / Resume." TextWrapping="Wrap" Foreground="#586680" FontSize="12" Margin="0,5,0,0"/>
+                <TextBlock x:Name="RegistrationWarning" Text="A shortcut is being used by another application. The tray controls will still work." Visibility="Collapsed"
+                           TextWrapping="Wrap" Foreground="#A54320" FontSize="12" FontWeight="SemiBold" Margin="0,10,0,0"/>
+            </StackPanel>
+        </Border>
+        <Button Grid.Row="3" Content="Close" IsCancel="True" HorizontalAlignment="Right" Width="110" Click="Close_Click" Margin="0,15,0,0"
+                Background="#1765D1" Foreground="White" BorderThickness="0"/>
+    </Grid>
+</Window>
